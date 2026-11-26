@@ -88,12 +88,15 @@ Designed a product-focused landing page highlighting product features, benefits,
 Category: Personal Portfolio & CRM Automation Website
 Developed a professional portfolio website showcasing GoHighLevel expertise, CRM solutions, sales funnels, AI-powered automation, and business integration services.
 Platform: WordPress
-🔗 Live Website⁠
-8. Uplift Solution
+
+🔗 Live Website⁠ (https://Arshad Iqbal.upliftsolution.org )
+
+9. Uplift Solution
 Category: Business & Virtual Staffing Website
 Developed a business website focused on providing virtual staffing solutions, AI automation, customer support, dispatching, and administrative services for HVAC and other trade businesses.
-Platform: WordPress
-🔗 Live Website⁠
+Platform: Wordpress
+
+🔗 Live Website⁠ (https://upliftsolution.org )
 
 ## 📩 Contact Me
 
