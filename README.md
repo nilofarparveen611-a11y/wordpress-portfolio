@@ -89,7 +89,7 @@ Category: Personal Portfolio & CRM Automation Website
 Developed a professional portfolio website showcasing GoHighLevel expertise, CRM solutions, sales funnels, AI-powered automation, and business integration services.
 Platform: WordPress
 
-🔗 Live Website⁠ (https://Arshad Iqbal.upliftsolution.org )
+🔗 Live Website⁠ (https://arshadiqbal.upliftsolution.org )
 
 9. Uplift Solution
 Category: Business & Virtual Staffing Website
