@@ -65,12 +65,15 @@ Developed a gaming and Android apps platform featuring app listings, search func
 
 ---
 
-### 5. Phone.com
-**Category:** Business Phone Service Website
+# 5. Gupis Youth Empowerment Forum (GYEF)**
+
+**Category:** Youth Empowerment & Community Development Website
+
+Developed a youth-focused website to showcase educational initiatives, leadership programs, community activities, and youth development opportunities.
 
 **Platform:** WordPress
 
-🔗 [Live Website](https://www.phone.com/)
+🔗 [Live Website](https://gyef.gilgitglobalreview.com/?utm_source=chatgpt.com)
 
 ---
 
