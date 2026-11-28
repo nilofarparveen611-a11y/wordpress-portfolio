@@ -94,7 +94,7 @@ Platform: WordPress
 
 🔗 Live Website⁠ (https://arshadiqbal.upliftsolution.org )
 
-9. Uplift Solution
+8. Uplift Solution
 Category: Business & Virtual Staffing Website
 Developed a business website focused on providing virtual staffing solutions, AI automation, customer support, dispatching, and administrative services for HVAC and other trade businesses.
 Platform: Wordpress
