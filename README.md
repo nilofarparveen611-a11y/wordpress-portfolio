@@ -99,7 +99,17 @@ Category: Business & Virtual Staffing Website
 Developed a business website focused on providing virtual staffing solutions, AI automation, customer support, dispatching, and administrative services for HVAC and other trade businesses.
 Platform: Wordpress
 
-🔗 Live Website⁠ (https://upliftsolution.org )
+🔗 Live Website⁠ (https://upliftsolution.org ) 
+
+### 9. Riaz Khan – Personal Business Portfolio
+
+**Category:** Personal Portfolio & Business Website
+
+Developed a professional personal portfolio website showcasing business expertise, services, professional experience, and business solutions.
+
+**Platform:** WordPress
+
+🔗 [Live Website](https://riazkhan.upliftsolution.org/)
 
 ## 📩 Contact Me
 
